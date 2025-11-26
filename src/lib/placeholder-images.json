@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "gst-insights-card-bg",
+      "description": "Abstract data visualization background",
+      "imageUrl": "https://picsum.photos/seed/gstinsight/400/200",
+      "imageHint": "abstract data"
+    }
+  ]
+}
